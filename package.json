@@ -1,0 +1,32 @@
+{
+  "name": "unspaghettify",
+  "version": "1.0.0",
+  "description": "An AI-powered spaghetti code untangler and logic checker.",
+  "main": "dist/index.js",
+  "bin": {
+    "unspaghettify": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "linter",
+    "spaghetti",
+    "ai",
+    "refactor",
+    "cleaner"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  }
+}

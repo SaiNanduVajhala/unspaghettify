@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+
+# Local configuration / secrets
+.env
+.env.local
+.env.*.local
+
+# Backups and temporary files
+*.bak
+*.log
+
+# Generated reports
+unspaghettify-report.md
+
+# Brainstorms and local test files
+Vibe-Coding-Spaghetti-Detector-Brainstorm.md
+messy_sample.js
